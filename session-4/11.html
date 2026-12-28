@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="pf-body">
+  <header class="pf-navbar">
+    <strong>MY PORTFOLIO</strong>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="pf-main">
+    <section class="pf-hero">
+      <p>FRONTEND DEVELOPER</p>
+      <h1>Hello, I build for the web.</h1>
+      <a class="pf-button" href="#projects">View projects</a>
+    </section>
+
+    <section id="projects" class="pf-section">
+      <h2 class="pf-title">Projects</h2>
+      <div class="pf-grid">
+        <article class="pf-card">
+          <span class="pf-badge">NEW</span>
+          <h3>Parking Finder</h3>
+          <p>Web app</p>
+        </article>
+        <article class="pf-card">
+          <h3>Weather Tracker</h3>
+          <p>API project</p>
+        </article>
+        <article class="pf-card">
+          <h3>Online Store</h3>
+          <p>Web design</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="pf-section">
+      <h2 class="pf-title">Contact</h2>
+      <label for="pf-email" class="pf-label">Email</label>
+      <input
+        id="pf-email"
+        class="pf-input"
+        type="email"
+        placeholder="name@example.com"
+      />
+    </section>
+  </main>
+</body>
+</html>
